@@ -1,0 +1,69 @@
+{
+  "moduleTitle": "Introduction to Blockchain and Web3",
+  "moduleId": "blockchain-web3-101",
+  "description": "Learn the fundamentals of blockchain technology and explore the basics of the emerging Web3 ecosystem.",
+  "learningObjectives": [
+    "Understand the concept of blockchain and its key features",
+    "Describe the evolution from Web1 to Web3",
+    "Explain how smart contracts work",
+    "Identify real-world use-cases for blockchain applications"
+  ],
+  "sections": [
+    {
+      "sectionTitle": "What is Blockchain?",
+      "content": "Blockchain is a distributed ledger technology that allows data to be stored globally on thousands of servers while letting anyone on the network see everyone else's entries in real-time. Learn about blocks, hashes, consensus mechanisms, and the properties of decentralized systems.",
+      "quiz": [
+        {
+          "question": "What is a blockchain?",
+          "options": ["A type of database", "A centralized server", "A distributed ledger", "A web browser"],
+          "correctAnswer": "A distributed ledger"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Evolution of the Web: Web1, Web2, and Web3",
+      "content": "Explore how the internet has evolved, moving from static pages (Web1), to social and dynamic applications (Web2), to user-owned and decentralized services (Web3).",
+      "activity": "Draw a timeline showing the evolution from Web1 through Web3, including notable technologies and examples."
+    },
+    {
+      "sectionTitle": "Smart Contracts",
+      "content": "Smart contracts are self-executing programs that run on the blockchain and facilitate, verify, or enforce the negotiation or performance of a contract.",
+      "example": "Consider Ethereum's ERC-20 token standard as a smart contract application."
+    },
+    {
+      "sectionTitle": "Blockchain in Action: Use Cases",
+      "content": "Discover current real-world applications of blockchain such as cryptocurrency, supply chain tracking, NFTs, and decentralized finance (DeFi).",
+      "activity": "Research and present a short report on a blockchain project that interests you."
+    }
+  ],
+  "resources": [
+    {
+      "type": "video",
+      "title": "Blockchain Explained Simply",
+      "url": "https://www.youtube.com/watch?v=SSo_EiwzMds"
+    },
+    {
+      "type": "website",
+      "title": "Ethereum Official Site",
+      "url": "https://ethereum.org"
+    },
+    {
+      "type": "article",
+      "title": "The Evolution of Web3",
+      "url": "https://www.coindesk.com/learn/web3/"
+    }
+  ],
+  "assessment": {
+    "type": "quiz",
+    "questions": [
+      {
+        "question": "List two features that make blockchain secure.",
+        "answer": "Decentralization and cryptographic hashing"
+      },
+      {
+        "question": "What is a smart contract?",
+        "answer": "A self-executing program on the blockchain"
+      }
+    ]
+  }
+}
